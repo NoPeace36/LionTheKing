@@ -1,0 +1,11 @@
+{
+  "name": "Lion The King #1",
+  "symbol": "LTK",
+  "description": "The King watches over his lands with wisdom and power.",
+  "image": "ipfs://QmbFMke1KXqnYyBBWxB74N4c5SBnJMVAiMNRcGu6x1AwQH",
+  "attributes": [
+    { "trait_type": "Mood", "value": "Watchful" },
+    { "trait_type": "Crown", "value": "Emerald" },
+    { "trait_type": "Background", "value": "Savanna" }
+  ]
+}
