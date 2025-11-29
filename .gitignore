@@ -1,0 +1,23 @@
+# Node / npm
+node_modules/
+package-lock.json
+npm-debug.log
+
+# Hashlips build outputs (ако не искаш да качваш build)
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+*.pem
+*.key
+
+# Editor
+.vscode/
+.idea/
+
+# large temp files
+*.zip
